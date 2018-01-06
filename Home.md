@@ -1,4 +1,4 @@
-Welcome to the REST-services-SpringBoot wiki!
+Welcome to the REST-services-SpringBoot!
 
 Let's create a REST service for a  “Member” service so that we can easily:
  -- Create a new member
